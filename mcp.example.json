@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-room": {
+      "command": "python3",
+      "args": ["/absolute/path/to/ai-room/skills/ai-room/scripts/bridge.py", "mcp"]
+    }
+  }
+}

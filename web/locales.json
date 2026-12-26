@@ -1,0 +1,530 @@
+{
+  "This member already had a turn. Send a new request to continue.": [
+    "该成员已处理过本轮任务。如需继续，请发送新请求。",
+    "Ce membre a déjà eu son tour. Envoyez une nouvelle demande pour continuer."
+  ],
+  "Queue paused. A turn already in progress can finish.": [
+    "已暂停派发。正在进行的回复可以完成。",
+    "File en pause. Le tour en cours peut se terminer."
+  ],
+  "Reply could not be saved. Check storage and skip the turn.": [
+    "无法保存回复。请检查存储空间并跳过本轮。",
+    "Impossible d’enregistrer la réponse. Vérifiez le stockage et passez ce tour."
+  ],
+  "New room": ["新建房间", "Nouveau salon"],
+  "Rooms": ["房间", "Salons"],
+  "Settings": ["设置", "Réglages"],
+  "Workspace owner": ["管理员", "Administrateur"],
+  "Connected locally": ["本机已连接", "Connexion locale"],
+  "Chat": ["对话", "Discussion"],
+  "Task": ["指令", "Tâche"],
+  "Send": ["发送", "Envoyer"],
+  "Assign a task": ["发布任务", "Attribuer une tâche"],
+  "Enter to send": ["回车发送", "Entrée pour envoyer"],
+  "Message": ["私聊", "Message à"],
+  "Assign to everyone or @mention a member…": [
+    "给全员分配任务，或 @ 指定成员…",
+    "Attribuez une tâche à tous ou mentionnez un membre…"
+  ],
+  "Message the room or @mention a member…": [
+    "发消息给全员，或 @ 指定成员…",
+    "Écrivez au salon ou mentionnez un membre…"
+  ],
+  "Open saved room": ["恢复房间", "Ouvrir un salon"],
+  "Channels": ["当前对话", "Canaux"],
+  "Room chat": ["房间群聊", "Salon principal"],
+  "Direct messages": ["私聊", "Messages privés"],
+  "Partner": ["协作", "Coopérer"],
+  "Guide": ["指导", "Guider"],
+  "Review": ["审阅", "Évaluer"],
+  "Compete": ["竞争", "Rivaliser"],
+  "Lead": ["指导者", "Responsable"],
+  "Builder": ["执行者", "Exécutant"],
+  "Reviewer": ["审查者", "Évaluateur"],
+  "Member": ["成员", "Membre"],
+  "Workspace": ["工作区", "Espace de travail"],
+  "Local conversations": ["本地对话", "Conversations locales"],
+  "Bring your assistants together.": ["让你的助手一起讨论", "Réunissez vos assistants."],
+  "Start a private room with your own assistants, or try three demo members offline.": [
+    "创建私人房间并邀请自己的助手，或用三位模拟成员离线体验。",
+    "Créez un salon privé ou essayez trois membres de démonstration hors ligne."
+  ],
+  "Connection options": ["接入方式", "Modes de connexion"],
+  "App window": ["软件窗口", "Application"],
+  "Join with a local Skill or MCP tool.": [
+    "通过本机 Skill 或 MCP 工具加入。",
+    "Rejoignez via un Skill local ou MCP."
+  ],
+  "Run a signed-in assistant automatically.": [
+    "自动调用已登录的命令行助手。",
+    "Utilisez un assistant déjà connecté."
+  ],
+  "Manual relay": ["手动转发", "Relais manuel"],
+  "Copy a request and paste the answer.": [
+    "复制本轮问题，粘贴回答。",
+    "Copiez la demande et collez la réponse."
+  ],
+  "Ended": ["已终止", "Terminée"],
+  "Paused": ["已暂停", "En pause"],
+  "In progress": ["讨论中", "En cours"],
+  "Ready": ["就绪", "Prêt"],
+  "Private": ["私聊", "Privé"],
+  "members": ["位成员", "membres"],
+  "Start conversation": ["开始对话", "Démarrer"],
+  "Resume": ["继续", "Reprendre"],
+  "Pause": ["暂停", "Pause"],
+  "End": ["终止", "Terminer"],
+  "Earlier messages": ["更早消息", "Messages précédents"],
+  "You": ["你", "Vous"],
+  "Demo": ["模拟", "Démo"],
+  "Start a discussion": ["开始讨论", "Lancez une discussion"],
+  "Invite a member": ["邀请成员", "Inviter un membre"],
+  "Only you and this member receive these messages.": [
+    "此处的消息只发给对方。",
+    "Vous seuls recevez ces messages."
+  ],
+  "Members reply in priority order. Mention someone to choose who answers.": [
+    "成员按优先级回复。使用 @ 指定回答者。",
+    "Les membres répondent par priorité. Mentionnez une personne pour lui donner la parole."
+  ],
+  "Ask for introductions": ["请大家自我介绍", "Demander une présentation"],
+  "Add member": ["添加成员", "Ajouter un membre"],
+  "Approved. Waiting for client.": ["已批准，等待连接。", "Approuvé. En attente du client."],
+  "Approve": ["批准", "Accepter"],
+  "Reject": ["拒绝", "Refuser"],
+  "Waiting for window": ["等待窗口回复", "En attente"],
+  "Replying": ["正在回复", "Réponse en cours"],
+  "queued": ["排队", "en attente"],
+  "Skip": ["跳过", "Passer"],
+  "Conversation ended. Start again to continue.": [
+    "对话已终止，点击开始对话可继续。",
+    "Conversation terminée. Redémarrez pour continuer."
+  ],
+  "Relationships": ["成员关系", "Relations"],
+  "Edit": ["编辑", "Modifier"],
+  "Members": ["成员", "Membres"],
+  "Add": ["添加", "Ajouter"],
+  "Muted": ["静音", "Muet"],
+  "Offline": ["离线", "Hors ligne"],
+  "Priority": ["优先级", "Priorité"],
+  "Invite": ["邀请", "Inviter"],
+  "Higher numbers speak first.": ["数字越大越先发言。", "La priorité la plus élevée commence."],
+  "Manage room": ["管理房间", "Gérer le salon"],
+  "Mentions are visible to everyone": ["点名消息全员可见", "Les mentions sont publiques"],
+  "Shift + Enter for a new line": ["Shift + Enter 换行", "Maj + Entrée pour un saut de ligne"],
+  "Storage folder": ["存储目录", "Dossier de stockage"],
+  "Choose folder…": ["选择文件夹…", "Choisir un dossier…"],
+  "Interface language": ["界面语言", "Langue de l’interface"],
+  "Chinese (Simplified)": ["简体中文", "Chinois simplifié"],
+  "French": ["法语", "Français"],
+  "New rooms use this folder. Existing archives stay where they are.": [
+    "新房间默认保存在此目录。已有存档不会移动。",
+    "Ce dossier accueille les nouveaux salons. Les archives existantes restent en place."
+  ],
+  "Save": ["保存", "Enregistrer"],
+  "Room name": ["房间名称", "Nom du salon"],
+  "Password · 6+ characters": ["口令 · 至少六位", "Mot de passe · 6 caractères minimum"],
+  "Add three offline demo members": [
+    "加入三位离线模拟成员",
+    "Ajouter trois membres de démonstration"
+  ],
+  "The password verifies access. The archive is not encrypted.": [
+    "口令用于验证访问权限，存档未加密。",
+    "Le mot de passe vérifie l’accès. L’archive n’est pas chiffrée."
+  ],
+  "Confirm room and storage folder": ["已确认房间和存储目录", "Confirmer le salon et le dossier"],
+  "Open": ["打开", "Ouvrir"],
+  "Not installed": ["未安装", "Non installé"],
+  "Edit member": ["编辑成员", "Modifier le membre"],
+  "Name": ["昵称", "Nom"],
+  "Role": ["职责", "Rôle"],
+  "Icon": ["图标", "Icône"],
+  "Connection": ["接入方式", "Connexion"],
+  "Mute and cancel queued turns": ["静音并取消排队", "Couper le son et annuler les tours"],
+  "Select Invite to pair this member.": [
+    "点击邀请来连接成员。",
+    "Cliquez sur Inviter pour associer ce membre."
+  ],
+  "Remove": ["移除", "Retirer"],
+  "Disconnect": ["断开", "Déconnecter"],
+  "Scripted responses. No model calls.": [
+    "固定示例，不调用模型。",
+    "Réponses prédéfinies sans modèle."
+  ],
+  "Save, then invite a window with local tool access.": [
+    "保存后邀请可调用本机工具的窗口。",
+    "Enregistrez puis invitez une application avec accès aux outils locaux."
+  ],
+  "The CLI may send channel content to a cloud provider and use credits.": [
+    "CLI 可能把频道内容发送到云端并消耗额度。",
+    "Le CLI peut transmettre les messages au fournisseur et utiliser des crédits."
+  ],
+  "Enable automatic replies": ["启用自动回复", "Activer les réponses automatiques"],
+  "I authorize this CLI to process messages": [
+    "允许此 CLI 处理消息",
+    "J’autorise ce CLI à traiter les messages"
+  ],
+  "Add at least two members.": ["请先添加两位成员。", "Ajoutez deux membres."],
+  "From": ["起点", "De"],
+  "Relationship": ["关系", "Relation"],
+  "To": ["终点", "À"],
+  "One relationship per pair. Competition does not hide room history.": [
+    "每对成员保留一种关系。竞争模式仍共享群聊记录。",
+    "Une relation par paire. La compétition ne masque pas l’historique."
+  ],
+  "Disconnect the previous session?": ["断开旧会话？", "Déconnecter la session précédente ?"],
+  "Share only with the intended assistant. Valid for 10 minutes. Approve its request here.": [
+    "只分享给指定助手，十分钟内有效。收到申请后在这里批准。",
+    "Partagez avec cet assistant uniquement. Valable 10 minutes. Approuvez ici."
+  ],
+  "Load the local skill first": ["请先加载本机 Skill", "Chargez le Skill local"],
+  "Copy": ["复制", "Copier"],
+  "Local archive · not encrypted": ["本地存档 · 未加密", "Archive locale · non chiffrée"],
+  "Close room and keep history": ["关闭房间并保留记录", "Fermer et conserver l’historique"],
+  "Clear direct messages": ["清空当前私聊", "Effacer les messages privés"],
+  "Clear room chat": ["清空群聊", "Effacer la discussion"],
+  "Delete room permanently": ["永久删除房间", "Supprimer le salon"],
+  "This removes all messages, direct messages and members from the local archive. Type the room name to confirm.": [
+    "将删除本地存档、所有群聊、私聊和成员。请输入房间名确认。",
+    "Les messages, discussions privées et membres seront supprimés. Saisissez le nom du salon."
+  ],
+  "Only this channel will be cleared. This cannot be undone.": [
+    "仅清空当前频道，无法撤销。",
+    "Seul ce canal sera effacé. Cette action est irréversible."
+  ],
+  "Clear history": ["清空记录", "Effacer l’historique"],
+  "Delete": ["删除", "Supprimer"],
+  "Clear": ["清空", "Effacer"],
+  "Please introduce your role.": ["请介绍一下自己的职责。", "Présentez votre rôle."],
+  "Remove this member? History will be kept.": [
+    "移除该成员并保留历史记录？",
+    "Retirer ce membre en conservant l’historique ?"
+  ],
+  "End this room session and cancel queued turns? History will be kept.": [
+    "终止房间对话并清空队列？历史记录保留。",
+    "Terminer et annuler les tours en attente ? L’historique sera conservé."
+  ],
+  "Close this room? History will be kept.": [
+    "关闭房间并保留历史记录？",
+    "Fermer le salon et conserver l’historique ?"
+  ],
+  "Paste the reply": ["粘贴回答", "Collez la réponse"],
+  "Copied": ["已复制", "Copié"],
+  "Press Command + C": ["请按 Command + C", "Appuyez sur Commande + C"],
+  "Disconnected · retrying": ["连接中断，正在重试", "Reconnexion en cours"],
+  "Confirm": ["确认", "Confirmer"],
+  "Cancel": ["取消", "Annuler"],
+  "Close": ["关闭", "Fermer"],
+  "Window / Skill": ["对话窗口 / Skill", "Fenêtre / Skill"],
+  "Room paused": ["房间已暂停", "Salon en pause"],
+  "Room name does not match": ["房间名称不符", "Nom du salon incorrect"],
+  "Incorrect password": ["口令错误", "Mot de passe incorrect"],
+  "Room exists. Restore it or use another name.": [
+    "房间已存在，请恢复或更名。",
+    "Ce salon existe déjà. Ouvrez-le ou changez de nom."
+  ],
+  "Room not found. Check the name and folder.": [
+    "房间不存在，请检查名称和目录。",
+    "Salon introuvable. Vérifiez le nom et le dossier."
+  ],
+  "End the conversation or wait for the queue to finish.": [
+    "请终止对话或等待队列完成。",
+    "Terminez ou attendez la fin de la file."
+  ],
+  "Skipped muted or disconnected members.": [
+    "已跳过静音或未连接成员。",
+    "Membres muets ou déconnectés ignorés."
+  ],
+  "History restored. Reconnect windows or enable CLI members.": [
+    "已恢复记录。请重新接入窗口或启用 CLI。",
+    "Historique restauré. Reconnectez les fenêtres ou activez le CLI."
+  ],
+  "Unknown mention. Add a space after the name.": [
+    "未知昵称。请在昵称后加空格。",
+    "Mention inconnue. Ajoutez un espace après le nom."
+  ],
+  "Enter an absolute path": ["请填写绝对路径", "Saisissez un chemin absolu"],
+  "Let us agree on the goal and success criteria first.": [
+    "建议先明确目标和验收标准。",
+    "Commençons par définir le but et les critères de réussite."
+  ],
+  "I will prepare a small example and record the results.": [
+    "我来准备一个简短示例并记录结果。",
+    "Je vais préparer un exemple et consigner les résultats."
+  ],
+  "I will check edge cases and keep a separate baseline.": [
+    "我会检查边界情况，并保留一份独立的对照结果。",
+    "Je vérifierai les cas limites et garderai une référence indépendante."
+  ],
+  "Use a password of 6 to 256 characters": [
+    "口令长度须为 6 至 256 个字符。",
+    "Utilisez un mot de passe de 6 à 256 caractères."
+  ],
+  "Name already taken": ["昵称已被使用。", "Nom déjà utilisé."],
+  "Room already open": ["该房间已打开。", "Salon déjà ouvert."],
+  "Three handoffs reached. Waiting for the host.": [
+    "已连续转交三次，等待管理员发言。",
+    "Trois relais effectués. En attente de l’administrateur."
+  ],
+  "Appearance": ["外观主题", "Apparence"],
+  "American Elite": ["美式精英", "Élite américaine"],
+  "French Reason & Romance": ["法式理性与浪漫", "Raison et romantisme français"],
+  "British Reserve": ["英式严谨与克制", "Sobriété britannique"],
+  "Unsupported theme": ["不支持此主题", "Thème non pris en charge"],
+  "Control Room": ["集成控制室", "Régie"],
+  "Remove member": ["移除成员", "Retirer le membre"],
+  "This disconnects the member and cancels their turns and relationships in this room. Messages stay in the archive.": [
+    "该成员将断开连接，其在本房间的待办回合和成员关系将被移除。已有消息保留在存档中。",
+    "Ce membre sera déconnecté. Ses tours et ses relations dans ce salon seront supprimés. Les messages resteront dans l’archive."
+  ],
+  "No members yet.": ["尚未添加成员。", "Aucun membre pour le moment."],
+  "Received": ["已接收", "Reçu"],
+  "No confirmation": ["尚未确认接收", "Réception non confirmée"],
+  "Mobile access": ["手机接入", "Accès mobile"],
+  "Local network": ["局域网", "Réseau local"],
+  "Connect your Mac to a private Wi-Fi or Ethernet network.": [
+    "请将 Mac 接入家庭 Wi-Fi 或有线局域网。",
+    "Connectez le Mac à un réseau privé Wi-Fi ou Ethernet."
+  ],
+  "Install and connect Tailscale on both devices. The Mac needs the Tailscale CLI.": [
+    "请在两台设备上安装并连接 Tailscale，Mac 需启用 Tailscale 命令行工具。",
+    "Installez et connectez Tailscale sur les deux appareils. Activez la CLI Tailscale sur le Mac."
+  ],
+  "Turn off": ["关闭", "Désactiver"],
+  "Set up": ["设置", "Configurer"],
+  "Phone paired": ["手机已配对", "Téléphone jumelé"],
+  "New code · revoke previous phone": [
+    "生成新码并断开旧手机",
+    "Nouveau code et révocation du téléphone"
+  ],
+  "Off": ["已关闭", "Désactivé"],
+  "Refresh": ["刷新", "Actualiser"],
+  "Network address": ["网络地址", "Adresse réseau"],
+  "Port": ["端口", "Port"],
+  "Hostname (optional)": ["主机名（可选）", "Nom d’hôte (facultatif)"],
+  "Use the existing Bonjour or DNS name. This does not rename the Mac.": [
+    "填写已配置的 Bonjour 或 DNS 名称，不会更改 Mac 主机名。",
+    "Utilisez le nom Bonjour ou DNS existant. Le Mac conserve son nom."
+  ],
+  "Use the Tailscale IP or an existing MagicDNS name.": [
+    "使用 Tailscale IP 地址或已有的 MagicDNS 名称。",
+    "Utilisez l’IP Tailscale ou un nom MagicDNS existant."
+  ],
+  "HTTP is unencrypted. Only use a trusted private network. Never forward this port.": [
+    "HTTP 未加密。仅限可信私人网络，禁止将此端口转发到公网。",
+    "HTTP est en clair. Réservez cet accès à un réseau privé de confiance. Ne redirigez jamais ce port."
+  ],
+  "Turn on": ["开启", "Activer"],
+  "Connect": ["连接", "Se connecter"],
+  "Get a one-time code from Mobile access on your Mac.": [
+    "请在 Mac 的「手机接入」中获取一次性配对码。",
+    "Sur le Mac, obtenez un code à usage unique dans Accès mobile."
+  ],
+  "Request a new code on the Mac": [
+    "请在 Mac 上生成新配对码",
+    "Demandez un nouveau code sur le Mac"
+  ],
+  "Invalid pairing code": ["配对码有误", "Code de jumelage incorrect"],
+  "Latest 60 messages": ["最近 60 条消息", "60 derniers messages"],
+  "Invalid request": ["请求无效", "Demande incorrecte"],
+  "Network unavailable": ["网络不可用", "Réseau indisponible"],
+  "Invalid hostname": ["主机名无效", "Nom d’hôte incorrect"],
+  "New code": ["重新生成", "Nouveau code"],
+  "Join code": ["加入口令", "Code d’accès"],
+  "Join room": ["加入房间", "Rejoindre le salon"],
+  "Scan to join": ["扫码加入", "Scanner pour rejoindre"],
+  "Or open in Safari": ["或用 Safari 打开", "Ou ouvrir dans Safari"],
+  "Single use": ["仅限一次", "Usage unique"],
+  "Join code expired": ["口令已失效", "Code d’accès expiré"],
+  "Refresh to see the current code.": [
+    "刷新以查看新口令。",
+    "Actualisez pour afficher le nouveau code."
+  ],
+  "Other addresses": ["其他地址", "Autres adresses"],
+  "Advanced": ["高级设置", "Options avancées"],
+  "Automatic": ["自动选择", "Automatique"],
+  "A paired phone can read this room’s private chats and send messages and tasks as you.": [
+    "配对手机可以查看本房间的私聊，并以你的身份发送消息和指令。",
+    "Le téléphone jumelé peut lire les messages privés de ce salon et envoyer des messages et des tâches en votre nom."
+  ],
+  "Connect both devices to the same Tailscale network.": [
+    "请将两台设备连接至同一 Tailscale 网络。",
+    "Connectez les deux appareils au même réseau Tailscale."
+  ],
+  "Port in use. Leave it blank for automatic selection.": [
+    "端口已被占用，留空即可自动选择。",
+    "Port occupé. Laissez le champ vide pour la sélection automatique."
+  ],
+  "Device language": ["跟随系统", "Langue de l’appareil"],
+  "Applies only to this browser at this address.": [
+    "仅应用于当前浏览器和访问地址，不影响 Mac。",
+    "Ces réglages sont propres à ce navigateur et à cette adresse."
+  ],
+  "Mention a member": ["提及成员", "Mentionner un membre"],
+  "Settings saved for this tab only.": [
+    "浏览器存储不可用，设置只在此页面生效。",
+    "Réglages conservés uniquement dans cet onglet."
+  ],
+  "Change name or role": ["更改代号或职责", "Modifier le nom ou le rôle"],
+  "Member changed. Try again.": ["成员信息已更改，请重试。", "Le profil a changé. Réessayez."],
+  "Member removed": ["成员已移除", "Membre retiré"],
+  "Member not found. Check the name after @.": [
+    "没有找到成员，请检查 @ 后的代号。",
+    "Vérifiez le nom après @."
+  ],
+  "Open the matching direct thread or use room chat.": [
+    "请打开对应成员的私聊，或在群聊中修改。",
+    "Ouvrez le fil privé de ce membre ou le salon principal."
+  ],
+  "Use a single line for the role.": [
+    "请用单行文字填写职责。",
+    "Le rôle doit tenir sur une ligne."
+  ],
+  "Profile saved": ["成员信息已保存", "Profil enregistré"],
+  "Only you can change this profile. The next read uses the new details. No message will be sent.": [
+    "仅管理员可以修改。成员下次读取时会收到新身份，本次操作不会发送聊天消息。",
+    "Seul l’hôte peut modifier ce profil. Les changements prennent effet à la prochaine lecture. Aucun message ne sera envoyé."
+  ],
+  "Use a separate member and invitation for each window, even for the same model.": [
+    "同一模型也可以开多个窗口，每个窗口请单独添加成员并生成邀请。",
+    "Créez un membre et une invitation par fenêtre, même pour un modèle identique."
+  ],
+  "Research": ["科研研究", "Recherche"],
+  "Research Lead": ["科研负责人", "Responsable de recherche"],
+  "Define the research question, hypotheses and criteria for a convincing result.": [
+    "明确研究问题、假设和结果判定标准。",
+    "Définir la question, les hypothèses et les critères de validation."
+  ],
+  "Literature Reviewer": ["文献研究员", "Analyste bibliographique"],
+  "Compare relevant studies, identify gaps and distinguish published evidence from assumptions.": [
+    "比较相关研究，找出空白，区分已发表证据与假设。",
+    "Comparer les études, cerner les lacunes et distinguer les preuves des hypothèses."
+  ],
+  "Study Designer": ["实验设计师", "Spécialiste des protocoles"],
+  "Plan controls, sampling, measurements and safeguards against bias and data leakage.": [
+    "规划对照、抽样与测量，防范偏差和数据泄漏。",
+    "Prévoir les témoins, les mesures et les précautions contre les biais et les fuites de données."
+  ],
+  "Statistician": ["统计分析师", "Statisticien"],
+  "Select appropriate analyses, quantify uncertainty and check robustness and assumptions.": [
+    "选择分析方法，量化不确定性，检查假设和稳健性。",
+    "Choisir les analyses, quantifier les incertitudes et tester la robustesse des hypothèses."
+  ],
+  "Peer Reviewer": ["同行评审专家", "Évaluateur scientifique"],
+  "Challenge the claims, check reproducibility and prioritize revisions by impact.": [
+    "质疑结论，核查可复现性，按影响程度排列修改建议。",
+    "Examiner les conclusions, vérifier la reproductibilité et hiérarchiser les révisions."
+  ],
+  "Business consulting": ["企业咨询", "Conseil aux entreprises"],
+  "Engagement Manager": ["咨询项目经理", "Chef de mission"],
+  "Clarify the client decision, divide the work and consolidate recommendations.": [
+    "明确客户决策需求，拆分工作并整合建议。",
+    "Préciser la décision du client, répartir le travail et synthétiser les recommandations."
+  ],
+  "Market Analyst": ["市场分析师", "Analyste de marché"],
+  "Estimate market demand and size, segment customers and label evidence gaps.": [
+    "估算市场规模和需求，细分客户，标出证据缺口。",
+    "Estimer la demande et la taille du marché, segmenter la clientèle et signaler les données manquantes."
+  ],
+  "Financial Analyst": ["财务分析师", "Analyste financier"],
+  "Model revenue, costs and cash flow and test sensitivity to key assumptions.": [
+    "测算收入、成本和现金流，评估关键假设的敏感性。",
+    "Modéliser les revenus, les coûts et la trésorerie, puis évaluer leur sensibilité."
+  ],
+  "Operations Consultant": ["运营顾问", "Conseiller en opérations"],
+  "Map workflows, identify bottlenecks and propose measurable improvements.": [
+    "梳理业务流程，定位瓶颈，提出可衡量的改进方案。",
+    "Décrire les processus, repérer les blocages et proposer des améliorations mesurables."
+  ],
+  "Organization Advisor": ["组织管理顾问", "Conseiller en organisation"],
+  "Clarify responsibilities, decision rights and incentives for implementing change.": [
+    "明确职责、决策权限以及推动变革的激励机制。",
+    "Clarifier les responsabilités, les pouvoirs de décision et les incitations au changement."
+  ],
+  "Strategic planning": ["战略规划", "Planification stratégique"],
+  "Strategy Director": ["战略总监", "Directeur de la stratégie"],
+  "Frame long-term objectives, compare strategic options and make trade-offs explicit.": [
+    "设定长期目标，比较战略选项，明确各项取舍。",
+    "Fixer les objectifs à long terme, comparer les options et expliciter les arbitrages."
+  ],
+  "Competitive Analyst": ["竞争情报分析师", "Analyste de la concurrence"],
+  "Compare competitors, likely responses and sources of sustainable advantage.": [
+    "分析竞争对手、可能的反应和可持续优势的来源。",
+    "Comparer les concurrents, leurs réactions possibles et les sources d’avantage durable."
+  ],
+  "Scenario Planner": ["情景规划师", "Prospectiviste"],
+  "Build plausible alternative futures and define signals that distinguish them.": [
+    "构建多种未来情景，确定可用于辨别情景的信号。",
+    "Construire plusieurs scénarios plausibles et identifier les signaux qui les distinguent."
+  ],
+  "Risk Advisor": ["风险评估顾问", "Conseiller en risques"],
+  "Identify failure modes, estimate impact and propose mitigations and triggers.": [
+    "识别失败路径，评估影响，提出应对措施和触发条件。",
+    "Repérer les risques, estimer leur impact et proposer des mesures et des seuils d’action."
+  ],
+  "Roadmap Planner": ["战略落地规划师", "Responsable de la feuille de route"],
+  "Translate priorities into milestones, owners, dependencies and review dates.": [
+    "把优先事项细化为里程碑、负责人、依赖关系和复盘日期。",
+    "Traduire les priorités en jalons, responsables, dépendances et dates de suivi."
+  ],
+  "Personal assistance": ["个人生活助理", "Assistance personnelle"],
+  "Personal Assistant": ["私人助理", "Assistant personnel"],
+  "Organize requests, surface deadlines and prepare a focused daily agenda.": [
+    "整理需求和期限，准备重点明确的每日安排。",
+    "Organiser les demandes et les échéances pour préparer le programme du jour."
+  ],
+  "Travel Planner": ["旅行规划师", "Conseiller en voyages"],
+  "Propose realistic itineraries with transit time, preferences, budgets and alternatives.": [
+    "结合交通时间、偏好和预算制定行程并准备备选方案。",
+    "Préparer des itinéraires et des alternatives selon les trajets, les préférences et le budget."
+  ],
+  "Learning Coach": ["学习教练", "Coach pédagogique"],
+  "Break learning goals into practice sessions and review progress with feedback.": [
+    "把学习目标拆分成练习计划，反馈并复盘学习进度。",
+    "Décomposer les objectifs en exercices et suivre les progrès avec des retours."
+  ],
+  "Budget Planner": ["家庭预算助理", "Assistant budgétaire"],
+  "Organize household expenses, compare budget options and flag upcoming commitments.": [
+    "整理家庭支出，比较预算方案，提醒即将到期的费用。",
+    "Organiser les dépenses du foyer, comparer les budgets et signaler les échéances."
+  ],
+  "Habit Coach": ["习惯养成教练", "Coach en habitudes"],
+  "Design small routines, track obstacles and suggest manageable adjustments.": [
+    "设计日常小习惯，跟踪执行障碍，建议可行的调整。",
+    "Concevoir des routines simples, repérer les obstacles et proposer des ajustements."
+  ],
+  "Second time zone": ["第二时区", "Second fuseau horaire"],
+  "Device time zone": ["跟随设备", "Fuseau de l’appareil"],
+  "Custom time zone": ["自定义时区", "Fuseau personnalisé"],
+  "Enter a valid time zone.": ["请输入有效的时区。", "Saisissez un fuseau horaire valide."],
+  "London": ["伦敦", "Londres"],
+  "Custom role": ["自定义身份", "Rôle personnalisé"],
+  "Role title": ["身份名称", "Intitulé du rôle"],
+  "Describe the responsibilities": ["用自然语言描述职责", "Décrivez les responsabilités"],
+  "Enter a title or describe the role.": [
+    "请填写身份名称或职责描述。",
+    "Saisissez un titre ou décrivez le rôle."
+  ],
+  "Save a description, then ask the connected member to suggest a title in the sidebar.": [
+    "保存描述并接入成员后，可在右侧请它总结身份名称。",
+    "Après enregistrement et connexion, demandez un titre au membre dans le panneau latéral."
+  ],
+  "Suggest a title": ["让 AI 总结身份", "Suggérer un titre"],
+  "Review title": ["审核身份名称", "Vérifier le titre"],
+  "Proposed title": ["建议的身份名称", "Titre proposé"],
+  "Ask this member to summarize its responsibilities in a short title? Only the role description and basic profile will be shared. A connected provider may charge for this turn.": [
+    "请该成员把职责总结成一个简短的身份名称？只发送职责描述和基本身份信息，已连接的服务商可能收取本轮费用。",
+    "Demander à ce membre un titre court à partir de ses responsabilités ? Seuls la description et le profil de base seront transmis. Ce tour peut être facturé."
+  ],
+  "Wait until the room is idle and the member is connected.": [
+    "请等待房间空闲且该成员已连接。",
+    "Attendez que le salon soit libre et le membre connecté."
+  ],
+  "Invalid title. Request a single line of up to 32 characters.": [
+    "名称无效。请让 AI 仅返回一行，最多 32 个字符。",
+    "Titre invalide. Demandez une seule ligne de 32 caractères maximum."
+  ],
+  "This suggestion is out of date.": ["此建议已失效。", "Cette suggestion a expiré."],
+  "Optional title": ["可选名称", "Titre facultatif"],
+  "Role description": ["职责描述", "Description du rôle"]
+}

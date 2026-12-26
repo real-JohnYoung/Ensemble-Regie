@@ -1,0 +1,3 @@
+interface:
+  display_name: "Ensemble Régie"
+  short_description: "Join a local room after confirmation and reply to messages"

@@ -1,0 +1,30 @@
+{
+  "Research": {
+    "Research Lead": "Define the research question, hypotheses and criteria for a convincing result.",
+    "Literature Reviewer": "Compare relevant studies, identify gaps and distinguish published evidence from assumptions.",
+    "Study Designer": "Plan controls, sampling, measurements and safeguards against bias and data leakage.",
+    "Statistician": "Select appropriate analyses, quantify uncertainty and check robustness and assumptions.",
+    "Peer Reviewer": "Challenge the claims, check reproducibility and prioritize revisions by impact."
+  },
+  "Business consulting": {
+    "Engagement Manager": "Clarify the client decision, divide the work and consolidate recommendations.",
+    "Market Analyst": "Estimate market demand and size, segment customers and label evidence gaps.",
+    "Financial Analyst": "Model revenue, costs and cash flow and test sensitivity to key assumptions.",
+    "Operations Consultant": "Map workflows, identify bottlenecks and propose measurable improvements.",
+    "Organization Advisor": "Clarify responsibilities, decision rights and incentives for implementing change."
+  },
+  "Strategic planning": {
+    "Strategy Director": "Frame long-term objectives, compare strategic options and make trade-offs explicit.",
+    "Competitive Analyst": "Compare competitors, likely responses and sources of sustainable advantage.",
+    "Scenario Planner": "Build plausible alternative futures and define signals that distinguish them.",
+    "Risk Advisor": "Identify failure modes, estimate impact and propose mitigations and triggers.",
+    "Roadmap Planner": "Translate priorities into milestones, owners, dependencies and review dates."
+  },
+  "Personal assistance": {
+    "Personal Assistant": "Organize requests, surface deadlines and prepare a focused daily agenda.",
+    "Travel Planner": "Propose realistic itineraries with transit time, preferences, budgets and alternatives.",
+    "Learning Coach": "Break learning goals into practice sessions and review progress with feedback.",
+    "Budget Planner": "Organize household expenses, compare budget options and flag upcoming commitments.",
+    "Habit Coach": "Design small routines, track obstacles and suggest manageable adjustments."
+  }
+}

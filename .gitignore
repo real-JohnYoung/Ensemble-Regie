@@ -1,0 +1,26 @@
+# Runtime state and local credentials
+rooms/
+*.airoom*
+*.lock
+settings.json
+.env*
+mcp.json
+*.log
+*.sqlite*
+*.db*
+*.pem
+*.key
+
+# Tooling and local builds
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.app/
+*.zip
+*.dmg
+*.dSYM/
+.build/
+dist/
+.vscode/
+.idea/

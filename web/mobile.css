@@ -1,0 +1,403 @@
+[hidden] {
+  display: none !important;
+}
+body {
+  display: block;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+}
+#pair,
+#chat {
+  height: 100%;
+  max-width: 680px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+#pair {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(#10111380, #101113da), var(--stone);
+  overflow: auto;
+  padding: 20px;
+}
+#join {
+  width: min(100%, 335px);
+  margin: auto;
+}
+.seal {
+  border: 1px solid #cbb38c;
+  border-radius: 10px;
+  width: 56px;
+  margin: auto;
+  color: var(--gold);
+  font: italic 24px/54px var(--roman);
+}
+h1 {
+  font: 400 40px/1.25 var(--script);
+  margin: 24px 0 0;
+  color: var(--gold);
+}
+#join .motto {
+  font: italic 16px var(--roman);
+  margin: 6px 0 34px;
+}
+#pin {
+  display: block;
+  text-align: center;
+  font-size: 20px;
+  letter-spacing: 5px;
+  width: 100%;
+  margin: 10px auto;
+  border: 1px solid #524738;
+  border-radius: 10px;
+  background: #141414;
+  padding: 12px;
+}
+#join button {
+  width: 100%;
+  margin-bottom: 16px;
+}
+.top {
+  padding: 6px 18px 12px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.top b {
+  font: italic 20px var(--roman);
+  color: var(--gold);
+}
+.top h2 {
+  font-size: 26px;
+  margin: 2px 0 10px;
+}
+#chat .row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+#chat button,
+#pair button {
+  min-height: 42px;
+  font-size: 15px;
+}
+#leave {
+  padding: 4px;
+  color: var(--muted);
+  font-size: 13px !important;
+}
+#status {
+  color: var(--muted);
+  text-align: right;
+}
+#channel {
+  max-width: 64%;
+  border: 1px solid var(--line);
+  background: var(--base);
+  font-size: 16px;
+  padding: 7px 10px;
+  min-height: 40px;
+}
+#chat #feed {
+  padding: 18px;
+  min-height: 0;
+  overflow: auto;
+  flex: 1;
+}
+#chat .msg {
+  gap: 0;
+  margin-bottom: 21px;
+}
+#chat .msg > div {
+  max-width: 96%;
+}
+#chat .bubble {
+  font-size: 16px;
+  line-height: 1.52;
+}
+#chat .meta b {
+  overflow-wrap: anywhere;
+}
+#send {
+  margin: 4px 12px 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 14px;
+  padding: 10px;
+}
+#send textarea {
+  font:
+    16px/1.4 -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  resize: none;
+  display: block;
+  background: transparent;
+  border: none;
+  width: 100%;
+  padding: 3px;
+  margin-bottom: 8px;
+}
+#mention {
+  margin-right: auto;
+}
+#submit {
+  padding: 6px 17px;
+}
+#toast {
+  width: max-content;
+  max-width: 90%;
+  bottom: 20%;
+}
+#chat .muted {
+  text-align: center;
+  padding-block: 12px;
+}
+
+/* Touch controls and preference sheet. */
+.open-prefs {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 44px;
+  color: var(--gold);
+}
+#pair .open-prefs {
+  align-self: flex-end;
+  margin: -10px -10px 10px 0;
+  flex-shrink: 0;
+}
+#pair {
+  justify-content: flex-start;
+  padding-bottom: max(20px, 6vh);
+}
+#chat .top .row:first-child {
+  gap: 4px;
+}
+#chat .open-prefs {
+  padding: 6px;
+  margin-right: -8px;
+}
+#leave {
+  margin-left: auto;
+}
+.top b {
+  line-height: 1.05;
+}
+.top {
+  flex-shrink: 0;
+}
+#send {
+  flex-shrink: 0;
+  border-radius: var(--panel);
+}
+#chat #message::placeholder,
+#pin::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+#preferences {
+  width: min(96vw, 440px);
+  padding: 20px;
+  max-height: 90dvh;
+  margin: auto;
+  overscroll-behavior: contain;
+  color: var(--text);
+}
+#preferences::backdrop {
+  background: #04050977;
+  backdrop-filter: blur(3px);
+}
+#preferences .row {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+#preferences button {
+  font-size: 16px;
+  min-height: 44px;
+}
+#cancel {
+  color: var(--gold);
+  padding-right: 4px;
+}
+#preferences select {
+  font-size: 16px;
+  min-height: 44px;
+}
+#preferences .themes {
+  margin: 20px 0 14px;
+}
+#preferences .themes > div {
+  display: flex;
+  gap: 9px;
+  flex-direction: column;
+}
+#preferences .choice {
+  flex-direction: row;
+  min-height: 66px;
+  align-items: stretch;
+}
+#preferences .choice input {
+  margin: 0;
+  padding: 0;
+  pointer-events: none;
+}
+#preferences .choice:has(:checked):after {
+  top: 50%;
+  right: 11px;
+  transform: translateY(-50%);
+}
+#preferences .caption {
+  text-align: left;
+  font-size: 14px;
+  padding: 8px 36px 8px 15px;
+  line-height: 1.35;
+}
+#preferences .mini {
+  width: 86px;
+  height: auto;
+  flex: none;
+  gap: 6px;
+}
+#preferences .mini span {
+  font-size: 29px;
+}
+#preferences .muted {
+  line-height: 1.5;
+  margin-bottom: 16px;
+  color: var(--muted);
+}
+#preferences .primary {
+  width: 100%;
+}
+@media (max-width: 370px) {
+  #chat #send .row {
+    gap: 4px;
+  }
+  #chat #send button {
+    padding-inline: 8px;
+    font-size: 14px;
+  }
+  #chat .top b {
+    font-size: 17px;
+  }
+  #preferences {
+    padding: 14px;
+  }
+  #preferences .mini {
+    width: 66px;
+  }
+  #preferences .caption {
+    padding-left: 10px;
+  }
+}
+
+/* Extend each desktop palette to the phone shell and join screen. */
+:root:not([data-theme="american"]) {
+  --surface: var(--paper);
+}
+:root:not([data-theme="american"]) #pin {
+  background: var(--paper);
+  border-color: var(--neutral);
+  color: var(--ink);
+}
+:root:not([data-theme="american"]) #send:focus-within {
+  border-color: var(--accent);
+}
+[data-theme="american"] .top {
+  background:
+    linear-gradient(100deg, #0e0e0fee, #14141580),
+    var(--stone) center/cover;
+  border-bottom-color: #564932;
+}
+[data-theme="american"] .top b {
+  font: 24px/1.05 var(--script);
+}
+[data-theme="french"] #pair {
+  background:
+    linear-gradient(125deg, #fffcf8 17%, #fffcf8b0 64%, #fffcf830),
+    url("/iris.svg") right -44px bottom -28px/66% auto no-repeat,
+    radial-gradient(ellipse at 96% 97%, #eccac5, #fffcf8 75%);
+}
+[data-theme="french"] .seal {
+  border-color: var(--accent);
+  border-radius: 50%;
+}
+[data-theme="french"] #join h1 {
+  font: italic 36px/1.15 var(--roman);
+}
+[data-theme="french"] .top {
+  background:
+    linear-gradient(92deg, #fffaf5 45%, #fffaf5a1),
+    url("/iris.svg") right -16px bottom -56px/149px auto no-repeat,
+    #fae7e4;
+}
+[data-theme="french"] .top h2 {
+  font-weight: 500;
+  letter-spacing: -0.6px;
+}
+[data-theme="french"] #send {
+  box-shadow: 0 4px 15px #8722440d;
+}
+[data-theme="british"] #pair,
+[data-theme="british"] .top {
+  background: var(--stripe), linear-gradient(145deg, #153f36, #0e2924);
+  color: #fff9ec;
+}
+[data-theme="british"] #pair :is(.seal, h1, .open-prefs),
+[data-theme="british"] .top :is(b, .open-prefs) {
+  color: var(--brass);
+}
+[data-theme="british"] #pair :is(label, .muted),
+[data-theme="british"] .top :is(#leave, #status) {
+  color: #dde5db;
+}
+[data-theme="british"] #join h1 {
+  font: 500 23px/1.4 var(--roman);
+  text-transform: uppercase;
+  letter-spacing: 1.7px;
+  padding: 12px 0;
+  border-block: 1px solid #ab915d;
+}
+[data-theme="british"] #join .motto {
+  margin-top: 16px;
+}
+[data-theme="british"] #join .primary {
+  background: var(--brass);
+  color: #153932;
+  border-color: var(--brass);
+}
+[data-theme="british"] #pin {
+  border-radius: 5px;
+}
+[data-theme="british"] .top {
+  border-bottom: 4px double var(--brass);
+}
+[data-theme="british"] .top b {
+  font: 500 15px/1.3 var(--roman);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+[data-theme="british"] #channel {
+  background: #13352e;
+  color: #fff9ec;
+  border-color: #bba57f;
+  color-scheme: dark;
+}
+[data-theme="british"] #pair .open-prefs:hover,
+[data-theme="british"] .top button:hover {
+  background: #ffffff14;
+}
+@media (max-width: 370px) {
+  [data-theme="american"] #chat .top b {
+    font-size: 21px;
+  }
+  [data-theme="british"] #chat .top b {
+    font-size: 12px;
+  }
+}
